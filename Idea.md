@@ -19,7 +19,7 @@ But I suspect that this is impossible. In that case, I want to come up with a re
 
 # Ideas that do not work
 
-So far, I've only had ideas that do not work
+So far, I've only had bad ideas. 
 
 ## Idea 1
 
