@@ -53,7 +53,7 @@ That means that the algorithm has to work something like this.
  1. The API call `GET /proof` inputs a parameter `challenge`. 
  2. The `challenge` is then added to `prover.py`. 
  3. Then `prover.py` opens all `.py` files in it's list of files and concats them together. 
- 4. The hash is calculated and returned to use user. 
+ 4. The hash is calculated and returned to the user. 
 
 This satisfies the following requirements:
 
