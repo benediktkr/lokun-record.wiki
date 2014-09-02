@@ -1,5 +1,3 @@
-# Why
-
 The problem with trusting a VPN provider (or anyone at that) is that you have to trust that they are actually doing what they say they are are doing. 
 
 Open source is only a half-measure in this, as they could be lying and running something entierly different. They may say that they do not log, and their code shows that, but in reality they may be running software that logs. 
