@@ -6,7 +6,7 @@ Open source is only a half-measure in this, as they could be lying and running s
 
 I want to know if there is a way to prevent this. I want to try to make a system that can prove to any user that it is indeed running the open source code. I dont know if this is possible, but I have some ideas I want to explore. 
 
-# The idea
+# Goals
 
 I will be focusing on the domain of a RESTful api and the dynamic languge Python, because that is what `lokun-record` is and it's easy to work with this idea within those paramters. A dynamic language that isn't compiled makes for a simpler reasonsing, I think. 
 
@@ -17,11 +17,13 @@ The end goal is a `HTTP GET` resource, with a challenge that returns a response 
  
 I belive that the first requirement will be the "easy" part and I haven't given a lot of thought to requirement 2 yet. 
 
-## First steps towards a proof algorithm
+But I suspect that this is impossible. In that case, I want to come up with a reasoning for why this is impossible that satisfies me. 
 
-## Ideas that do not work
+# Ideas that do not work
 
-### Idea 1
+So far, I've only had ideas that do not work
+
+## Idea 1
 
 Calculate a hash of all files and a challenge. 
 
@@ -31,7 +33,7 @@ Calculate a hash of all files and a challenge.
 
 This doesn't work, as it doesn't proove that the files are actually running, you just need to keep the files on the server and modify your `/proof` call to use them.
 
-### Idea 2
+## Idea 2
 
 Modify the file to contain the challenge. 
 
