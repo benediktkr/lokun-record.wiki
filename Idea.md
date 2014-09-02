@@ -21,24 +21,23 @@ I belive that the first requirement will be the "easy" part and I haven't given 
 
 ## Ideas that do not work
 
+### Idea 1
+
+Calculate a hash of all files and a challenge. 
+
  1. The API call `GET /proof` inputs a parameter `challenge`. 
  2. Concat the contents of all `.py` files in the source tree.
  3. Aggregate the hash of all of those files and the `challange` and return it to the user
 
 This doesn't work, as it doesn't proove that the files are actually running, you just need to keep the files on the server and modify your `/proof` call to use them.
 
-## Ideas that may work
+### Idea 2
+
+Modify the file to contain the challenge. 
 
 As we saw in the example before, if the contents of the files are known beforehand, the server can just keep a copy of the "good" files and modify the proof-call to be evil. This means that the entire contents of the files cannot be known beforehand, which means that the challenge has to be written to the `.py` file. We would have to add userdata to our source code files. On runtime. Yikes. 
 
-That means that the algorithm has to work something like this. 
-
- 1. The API call `GET /proof` inputs a parameter `challenge`. 
- 2. The `challenge` is then added to the `.py` that calculates the challenge. 
- 3. The contents of all `.py` files are concatted 
- 4. An aggregate hash is calculated and returned to use user. 
-
-This means that the server has prooved that the file that was edited, is being run on the sever and it contains the same data as the user expected (given that it verifies). 
+This brings forth a whole plethora of potential issues. From a security perspective this soulds like a horrible idea. And what about multithreading? 
 
 Handling user input is usually bad enough, but I'm proposing **adding user data to a source file**. How can we do this safely? I have some ideas that might (or might not) work:
 
@@ -47,6 +46,16 @@ Handling user input is usually bad enough, but I'm proposing **adding user data 
  3. The challenge will have to follow a certain format, otherwise it should be denied. For example, maybe it has to be 512-bit long bytestring, Base64 or hex encoded. 
  4. The challenge will be added to the bottom of `proover.py` as a comment. 
 
-This may not work, for some reasons;
+That means that the algorithm has to work something like this. 
 
- 1. The file `prover.py` is the only file that the user can be certain about. Even though it contains references to the other important files, the service provider could be running some entirely different files. He could even have set up his HTTP server to serve `/proof` from somewhere else, a chroot or maybe even an entirely different server. 
+ 1. The API call `GET /proof` inputs a parameter `challenge`. 
+ 2. The `challenge` is then added to `prover.py`. 
+ 3. Then `prover.py` opens all `.py` files in it's list of files and concats them together. 
+ 4. The hash is calculated and returned to use user. 
+
+This satisfies the following requirements:
+
+ 1. The response containst the challenge and is verifyable
+ 2. The response contains the hash of `prover.py` with the user-supplied challenge. 
+
+This **does not** work because it doesn't proove that `prover.py` was actually being run. The provider could still keep a "good" copy of the file around, edit that one and calculate a "good" hash, while still running a evil version of it's own software. 
