@@ -64,8 +64,8 @@ What if we:
 
  1. Insert the challange to the proof seed (`prover.py`)
  2. Make the seed reference _ALL_ source files in the project and config files.
-    - For a RESTlike API written in Python this could include configuration files showing a nginx config listening on `tcp/80` or `tcp/443` and uwsgi config running the `.py` files listed in `prover.py`. 
-    - The trust guarantee of this depends on how well made the configuration files are done, and will require manual verification (unless you write a tool for each specific service, or a specification for tests like this). For example, a nginx configuration should show that it is configured to explicitly listening on the real ip, rather than a wildcard interface. 
+    - For a RESTlike API written in Python this could include configuration files showing a nginx config listening on `tcp/80` or `tcp/443` on a specific ip address and uwsgi config running the `.py` files listed in `prover.py`.
+    - The trust guarantee of this depends on how well made the configuration files are done and will require manual verification (unless you write a tool for each specific service, or a specification for tests like this). 
  
 Does that mean that we can proove this?:
 
