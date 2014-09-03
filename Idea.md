@@ -86,3 +86,7 @@ What if you?:
  4. Use the good files to calculate the hashes
 
 So, this doesn't work because nothing proves that the correct processes are actually running. 
+
+# Summary
+
+ 1. Proving that the config files match the public records isn't enough, because the service can be shut down and then started after manually overriding the configs. 
