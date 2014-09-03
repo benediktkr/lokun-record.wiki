@@ -59,3 +59,21 @@ This satisfies the following requirements:
  2. The response contains the hash of `prover.py` with the user-supplied challenge. 
 
 This **does not** work because it doesn't proove that `prover.py` was actually being run. The provider could still keep a "good" copy of the file around, edit that one and calculate a "good" hash, while still running a evil version of it's own software. 
+
+# Ideas that may work
+
+What if we:
+
+ 1. Insert the challange to the proof seed (`prover.py`)
+ 2. Make the seed reference _ALL_ `*.py` file in the project and config files (for a REST api: configure files that manage a service listening on `tcp/80` or `tcp/443` and config files for app servers running e.g. a Python app)
+ 
+Does that mean that we can proove this?:
+
+ 1. The file `prover.py` has not been modified from the source
+    - Because it has the challenge injected into itself, the expected hash is not known to it and thus can't be faked
+ 2. The good and public version of `prover.py` is actually being called. 
+    - Same reasoning as point 1. 
+ 3. None of the files that `prover.py` references have been modified from the source. 
+    - If one of the references in `prover.py` to a verifyble file is altered, the hash of `prover.py` will be incorrect. 
+ 4. All of the files that `prover.py` references are the files actually in use
+    - The configuration files for the services can be manually checked that they are listening on the expected ip/port and that they are running the same source files as the proven `prover.py` is referencing. 
