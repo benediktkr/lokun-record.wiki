@@ -60,7 +60,7 @@ This satisfies the following requirements:
 
 This **does not** work because it doesn't proove that `prover.py` was actually being run. The provider could still keep a "good" copy of the file around, edit that one and calculate a "good" hash, while still running a evil version of it's own software. 
 
-# Ideas that may work
+## Idea 3
 
 What if we:
 
@@ -79,3 +79,12 @@ Does that mean that we can proove this?:
     - If one of the references in `prover.py` to a verifyble file is altered, the hash of `prover.py` will be incorrect. 
  4. All of the files that `prover.py` references are the files actually in use
     - The configuration files for the services can be manually checked that they are listening on the expected ip/port and that they are running the same source files as the proven `prover.py` is referencing. 
+
+What if you?:
+
+ 1. Shut down the nginx server
+ 2. Start a new http server manually 
+ 3. Have it run an evil version of the rest api 
+ 4. Use the good files to calculate the hashes
+
+So, this doesn't work because nothing proves that the correct processes are actually running. 
