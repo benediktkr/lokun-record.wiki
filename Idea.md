@@ -91,7 +91,7 @@ So, this doesn't work because nothing proves that the correct processes are actu
 
 What if we add this to the list of things hasehed
 
- 1. Hash of all referenced modules: `module.__package.__hash()`
+ 1. Hash of all referenced python modules: `module.__package.__hash()`
     - Requires the same environment to verify
  2. Output from `ps` showing services being run with the correct flag 
     - To prevent config overriding
