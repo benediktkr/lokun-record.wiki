@@ -10,11 +10,9 @@ I will be focusing on the domain of a RESTful api and the dynamic languge Python
 
 The end goal is a `HTTP GET` resource, with a challenge that returns a response that can be verified with a local clone of the code. This should prove the following things
 
- 1. The software being run (in this case, the `.py` files) are as they are shown on github
- 2. No additional files are being run
+ 1. The service provider has the public copies of the source files 
+ 2. These files are correctly describing the services and programs that are running
  
-I belive that the first requirement will be the "easy" part and I haven't given a lot of thought to requirement 2 yet. 
-
 But I suspect that this is impossible. In that case, I want to come up with a reasoning for why this is impossible that satisfies me. 
 
 # Ideas that do not work
