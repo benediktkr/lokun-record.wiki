@@ -87,6 +87,15 @@ What if you?:
 
 So, this doesn't work because nothing proves that the correct processes are actually running. 
 
+## Idea 4
+
+What if we add this to the list of things hasehed
+
+ 1. Hash of all referenced modules: `module.__package.__hash()`
+    - Requires the same environment to verify
+ 2. Output from `ps` showing services being run with the correct flag 
+    - To prevent config overriding
+
 # Summary
 
  1. Proving that the config files match the public records isn't enough, because the service can be shut down and then started after manually overriding the configs. 
