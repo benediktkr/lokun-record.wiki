@@ -55,7 +55,16 @@ SSL ceriticates in SSL rely on centralized Certificate Authorities (CA) to verif
  * Browsers and operating systems come pre-installed with a list of certificates to trust. Some certificates only exist in some browsers. Different vendors have different audit processes (some are closed). [I think I read sometime that there was found a certificate in firefox (?) that nobody knew where it came from]. 
  * Adoption of new CA certs is slow, it is requires software to update these hardcoded lists. 
 
+# Using the blockchain
 
+A rough outline of my idea:
+
+1. In the bitcoin blockchain, the majority rules (and thats why the bitcoin community has on a few occasions gotten scared when a mining pool suddenly has reached almost 50% of all mining power). That is, to convince other clients on the network that you have a certain Satoshi, a majority of the participants in the network have to agree on that. 
+2. I want to build on both the first-trust model seen in SSH and the web-of-trust in GPG. 
+3. The blockchain for SSL certs could have a key-value store, where the DNS name is the key and the value is the fingerprint of the certificate. 
+4. Idea from SSH: When a client first connects to a HTTPS server (say `example.com`), it checks the blockchain. If it can't find a match, it will insert the dns name and fingerprint it saw (and implicitly trust the server). This would be the "mining" part that creates new blocks. 
+5. When the next client connects to `example.com`, it sees the fingerprint "mined" by the first connecting client. If it matches, it will trust the fingerprint. 
+6. Here is a problem: what if the second client gets a non-matching certificate? Or more generally, should the majority that has "seen" the certificate rule, or should it be decided based on if the block containing this fingerprint has propagated to a majority of the participants in the network. I think that the majority should be based on who has "seen" the fingerprint. 
 
 # References
 [0]: https://pthree.org/2013/05/30/openssh-keys-and-the-drunken-bishop/
