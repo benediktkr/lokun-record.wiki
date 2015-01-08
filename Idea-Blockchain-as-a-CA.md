@@ -85,6 +85,12 @@ This is probably infeaseble, but an idea would be to keep the number of visits a
 
 The bitcoin blockchain was designed around the idea of moving some sort of value between addresses. The fingerprints of SSL certs are not values and they most certainly are not meant to move around. Is this difference too fundamental for the blockchain to be relevant?
 
+### Verification and difficulty
+
+Full nodes in the network should of course validate the blocks, just like in bitcoin. But maybe it would also be beneficial for full nodes to randomly validate addresses stored in the blockchain. 
+
+The difficulty can be used to determine the likelihood that a given node will validate a fingerprint in the blockchain. Theoretically, this would prevent servers from being DOSed after entering the blockchain. 
+
 ## Problems with the approach
 
 This approach shares the same problems as all other blockchain. The biggest problem being their sheer size (if the see any usage), so it would be infeaseble to use this sort of technique on embedded or mobile devices. But Bitcoin has a huge potential for mobile payments, but the mobile clients are not full nodes. This idea could utilize similar approaches to work on mobile and embedded devices. 
@@ -98,7 +104,9 @@ Some questions I have:
 
 ## Potential attack vectors
 
-???
+Denial of Service (of HTTPS servers): a bored adversary could monitor the blockchain for new addresses and DOS them with a botnet. 
+
+????
 
 # References
 [0]: https://pthree.org/2013/05/30/openssh-keys-and-the-drunken-bishop/
