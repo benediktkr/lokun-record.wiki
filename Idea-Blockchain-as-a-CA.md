@@ -55,16 +55,50 @@ SSL ceriticates in SSL rely on centralized Certificate Authorities (CA) to verif
  * Browsers and operating systems come pre-installed with a list of certificates to trust. Some certificates only exist in some browsers. Different vendors have different audit processes (some are closed). [I think I read sometime that there was found a certificate in firefox (?) that nobody knew where it came from]. 
  * Adoption of new CA certs is slow, it is requires software to update these hardcoded lists. 
 
-# Using the blockchain
+# Outline of my idea
 
-A rough outline of my idea:
+In the bitcoin blockchain, the majority rules (and thats why the bitcoin community has on a few occasions gotten scared when a mining pool suddenly has reached almost 50% of all mining power). That is, to convince other clients on the network that you have a certain Satoshi, a majority of the participants in the network have to agree on that. 
 
-1. In the bitcoin blockchain, the majority rules (and thats why the bitcoin community has on a few occasions gotten scared when a mining pool suddenly has reached almost 50% of all mining power). That is, to convince other clients on the network that you have a certain Satoshi, a majority of the participants in the network have to agree on that. 
-2. I want to build on both the first-trust model seen in SSH and the web-of-trust in GPG. 
-3. The blockchain for SSL certs could have a key-value store, where the DNS name is the key and the value is the fingerprint of the certificate. 
-4. Idea from SSH: When a client first connects to a HTTPS server (say `example.com`), it checks the blockchain. If it can't find a match, it will insert the dns name and fingerprint it saw (and implicitly trust the server). This would be the "mining" part that creates new blocks. 
-5. When the next client connects to `example.com`, it sees the fingerprint "mined" by the first connecting client. If it matches, it will trust the fingerprint. 
-6. Here is a problem: what if the second client gets a non-matching certificate? Or more generally, should the majority that has "seen" the certificate rule, or should it be decided based on if the block containing this fingerprint has propagated to a majority of the participants in the network. I think that the majority should be based on who has "seen" the fingerprint. 
+I want to build on both the first-trust model seen in SSH and the web-of-trust in GPG. 
+
+The blockchain for SSL certs could have a key-value store, where the DNS name is the key and the value is the fingerprint of the certificate. 
+
+Idea from SSH: When a client first connects to a HTTPS server (say `example.com`), it checks the blockchain. If it can't find a match, it will insert the dns name and fingerprint it saw (and implicitly trust the server). This would be the "mining" part that creates new blocks. The node is basically inserting a statement into the blockchain that it saw a certain URL/IP with a given fingerprint. 
+
+Idea from GPG: Participants in the network can sign this statement if they see the same fingerprint that is stored in the blockchain. This is not a web-of-trust, but it sort of represents the idea that "i testify that I checked that this person is who they claimed to be/this dns name has the fingerprint others claimed it has". Those two are equivalent in the sense that a key or address has the property it claims to have (in the case of GPG: they key is controlled by the person it is named after. In this idea: the HTTPS server has the same fingerprint that the blockchain claims it has). So not the same, but similar ideas. 
+
+When the next client connects to `example.com`, it sees the fingerprint "mined" by the first connecting client. If it matches, it will trust the fingerprint. 
+
+Here is a problem: what if the second client gets a non-matching certificate? Or more generally, should the majority that has "seen" the certificate rule, or should it be decided based on if the block containing this fingerprint has propagated to a majority of the participants in the network. I think that the majority should be based on who has "seen" the fingerprint. 
+
+## Protocol outline
+
+### Mining and blocks
+
+When a new HTTPS server enters the internet, it does not submit the fingerprint to the blockchain itself. Instead, that task would be done by the visiting client. 
+
+New blocks would be formed when new addresses and their SSL fingerprints are added. 
+
+This is probably infeaseble, but an idea would be to keep the number of visits a certain address has gotten in the blockchain. That would give a metric for the "age" of the fingerprint. Another "age" for the fingerprint can simply be the block depth it was submitted at.
+
+### Differences in usage from Bitcoin blockchain
+
+The bitcoin blockchain was designed around the idea of moving some sort of value between addresses. The fingerprints of SSL certs are not values and they most certainly are not meant to move around. Is this difference too fundamental for the blockchain to be relevant?
+
+## Problems with the approach
+
+This approach shares the same problems as all other blockchain. The biggest problem being their sheer size (if the see any usage), so it would be infeaseble to use this sort of technique on embedded or mobile devices. But Bitcoin has a huge potential for mobile payments, but the mobile clients are not full nodes. This idea could utilize similar approaches to work on mobile and embedded devices. 
+
+### Questions 
+
+Some questions I have:
+
+ 1. What happens when a server needs to replace it's certs for whatever reason?
+ 2. Is Namecoin relevant?
+
+## Potential attack vectors
+
+???
 
 # References
 [0]: https://pthree.org/2013/05/30/openssh-keys-and-the-drunken-bishop/
