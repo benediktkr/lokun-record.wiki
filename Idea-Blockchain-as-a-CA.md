@@ -59,7 +59,7 @@ SSL ceriticates in SSL rely on centralized Certificate Authorities (CA) to verif
 
 In the bitcoin blockchain, the majority rules (and thats why the bitcoin community has on a few occasions gotten scared when a mining pool suddenly has reached almost 50% of all mining power). That is, to convince other clients on the network that you have a certain Satoshi, a majority of the participants in the network have to agree on that. 
 
-I want to build on both the first-trust model seen in SSH and the web-of-trust in GPG. 
+I want to build on both the first-trust model seen in SSH and the web-of-trust in GPG. In a distributed blockchain. 
 
 The blockchain for SSL certs could have a key-value store, where the DNS name is the key and the value is the fingerprint of the certificate. 
 
