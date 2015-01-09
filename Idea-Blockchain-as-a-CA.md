@@ -85,11 +85,13 @@ This is probably infeaseble, but an idea would be to keep the number of visits a
 
 The bitcoin blockchain was designed around the idea of moving some sort of value between addresses. The fingerprints of SSL certs are not values and they most certainly are not meant to move around. Is this difference too fundamental for the blockchain to be relevant?
 
-### Verification and difficulty
+### Proof-of-work and difficulty
 
-Full nodes in the network should of course validate the blocks, just like in bitcoin. But maybe it would also be beneficial for full nodes to randomly validate addresses stored in the blockchain. 
+Full nodes in the network should of course validate the blocks, just like in bitcoin. But in bitcoin, we have proof-of-work. We don't have it here, since there is no work being done. However, instead of validating the proof-of-work when a new block is formed, nodes would check the fingerprints of the dns names in the new block. The block will not be valid unless the majority agrees about them. 
 
-The difficulty can be used to determine the likelihood that a given node will validate a fingerprint in the blockchain. Theoretically, this would prevent servers from being DOSed after entering the blockchain. 
+Maybe it would also be beneficial for full nodes to randomly validate addresses stored in the blockchain. 
+
+The difficulty can be used to determine the likelihood that a given node will validate a fingerprint in the blockchain. Theoretically, this would prevent servers from being DOSed after entering the blockchain, since the servers would get roughly the same number of hits regardless of the number of participants in the network. 
 
 ## Problems with the approach
 
