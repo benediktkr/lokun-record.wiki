@@ -87,7 +87,7 @@ The bitcoin blockchain was designed around the idea of moving some sort of value
 
 ### Proof-of-work and difficulty
 
-Full nodes in the network should of course validate the blocks, just like in bitcoin. But in bitcoin, we have proof-of-work. We don't have it here, since there is no work being done. However, instead of validating the proof-of-work when a new block is formed, nodes would check the fingerprints of the dns names in the new block. The block will not be valid unless the majority agrees about them. 
+Full nodes in the network should of course validate the blocks, just like in bitcoin. But in bitcoin, we have proof-of-work. We don't have it here, since there is no work being done. However, instead of validating the proof-of-work when a new block is formed, nodes would check the fingerprints of the dns names in the new block. The block will not be valid unless the majority agrees about them. This prevents the inclusion of false statements. 
 
 Maybe it would also be beneficial for full nodes to randomly validate addresses stored in the blockchain. 
 
