@@ -55,7 +55,7 @@ SSL ceriticates in SSL rely on centralized Certificate Authorities (CA) to verif
  * Browsers and operating systems come pre-installed with a list of certificates to trust. Some certificates only exist in some browsers. Different vendors have different audit processes (some are closed). [I think I read sometime that there was found a certificate in firefox (?) that nobody knew where it came from]. 
  * Adoption of new CA certs is slow, it is requires software to update these hardcoded lists. 
 
-# Outline of my idea
+# NameChain - Outline of my idea
 
 In the bitcoin blockchain, the majority rules (and thats why the bitcoin community has on a few occasions gotten scared when a mining pool suddenly has reached almost 50% of all mining power). That is, to convince other clients on the network that you have a certain Satoshi, a majority of the participants in the network have to agree on that. 
 
