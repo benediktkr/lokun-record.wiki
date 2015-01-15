@@ -110,6 +110,12 @@ Denial of Service (of HTTPS servers): a bored adversary could monitor the blockc
 
 ????
 
+# Similar work
+
+EFF SSL Observatory: https://www.eff.org/observatory
+
+They keep track off ssl certs out thefe and what clients see
+
 # References
 [0]: https://pthree.org/2013/05/30/openssh-keys-and-the-drunken-bishop/
 [1]: https://wiki.debian.org/Keysigning
