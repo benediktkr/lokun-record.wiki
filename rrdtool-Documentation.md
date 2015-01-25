@@ -35,3 +35,5 @@ I was collecting data to `monitor.log` for 6 months before i started using `rrdt
  2. Import with `monitorparser.py` tool
   
  3. Generate some graphs with `grap.sh`.
+
+I will probably have to re-import the log file if I add fields or decrease the interval. 
