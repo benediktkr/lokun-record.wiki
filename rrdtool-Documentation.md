@@ -19,8 +19,14 @@ We use `rrdtool` to generate some graphs. The data is currently being written to
         DS:usercount:GAUGE:8000:0:1000 \
         RRA:MAX:0.5:1:140160
     $
-   
-### Read from logfile
+
+### Update
+
+The program `monitor.py` is running with a cronjob and invokes `rrdtool update` with the appropriate parameters. 
+
+Currently, the databse expects a new value every 15 mins but we might decrease the time interval some time. (Not sure if 15 mins is detailed "enough")   
+
+### Import from logfile
 
 I was collecting data to `monitor.log` for 6 months before i started using `rrdtool`. Here is how I imported it to a RRD database. 
 
