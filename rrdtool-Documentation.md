@@ -10,11 +10,8 @@ We use `rrdtool` to generate some graphs. The data is currently being written to
 
 ## Setup
 
-### Read from logfile
-
-I was collecting data to `monitor.log` for 6 months before i started using `rrdtool`. Here is how I imported it to a RRD database. 
-
-1. Create database with
+### Create database 
+    
     ```
     $ rrdtool create monitor_db.rrd \           
         --step 900 \     
@@ -24,7 +21,14 @@ I was collecting data to `monitor.log` for 6 months before i started using `rrdt
         RRA:MAX:0.5:1:140160
     $
     ```
-2. Import with `monitorparser.py` tool
+
+### Read from logfile
+
+I was collecting data to `monitor.log` for 6 months before i started using `rrdtool`. Here is how I imported it to a RRD database. 
+
+ 1. Create database as per above
+
+ 2. Import with `monitorparser.py` tool
 
    ```
     $ python monitorparser.py
