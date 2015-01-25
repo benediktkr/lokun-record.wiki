@@ -4,8 +4,9 @@ We use `rrdtool` to generate some graphs. The data is currently being written to
 
 ## Links
 
-An understandable guide to `rrdtool`: https://calomel.org/rrdtool.html
-My question on ServerFault, good answer: See: http://serverfault.com/a/662196/148056
++ An understandable guide to `rrdtool`: https://calomel.org/rrdtool.html
+
++ My question on ServerFault, good answer: See: http://serverfault.com/a/662196/148056
 
 ## Setup
 
