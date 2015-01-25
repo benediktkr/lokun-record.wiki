@@ -29,7 +29,6 @@ I was collecting data to `monitor.log` for 6 months before i started using `rrdt
  1. Create database as per above
 
  2. Import with `monitorparser.py` tool
-
    ```
     $ python monitorparser.py
     preprocessing
@@ -37,5 +36,6 @@ I was collecting data to `monitor.log` for 6 months before i started using `rrdt
     rrdtool...
     done.
     $
+    ```
 
 3. Generate some grapsh with `grap.sh`.
