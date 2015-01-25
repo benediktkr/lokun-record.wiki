@@ -12,7 +12,6 @@ We use `rrdtool` to generate some graphs. The data is currently being written to
 
 ### Create database 
     
-    ```
     $ rrdtool create monitor_db.rrd \           
         --step 900 \     
         --start 1404249670 \
@@ -20,8 +19,7 @@ We use `rrdtool` to generate some graphs. The data is currently being written to
         DS:usercount:GAUGE:8000:0:1000 \
         RRA:MAX:0.5:1:140160
     $
-    ```
-
+   
 ### Read from logfile
 
 I was collecting data to `monitor.log` for 6 months before i started using `rrdtool`. Here is how I imported it to a RRD database. 
@@ -29,13 +27,5 @@ I was collecting data to `monitor.log` for 6 months before i started using `rrdt
  1. Create database as per above
 
  2. Import with `monitorparser.py` tool
-   ```
-    $ python monitorparser.py
-    preprocessing
-    done, count: 3222
-    rrdtool...
-    done.
-    $
-    ```
-
-3. Generate some grapsh with `grap.sh`.
+  
+ 3. Generate some graphs with `grap.sh`.
