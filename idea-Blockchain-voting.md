@@ -20,6 +20,8 @@ I know about the following projects related to disributed voting (all seem to be
 
     He splits participants into two groups. Posters (voters) and Timestampers. The timestamers will then spend bitcoins on the bitcoin blockchain to validate the votes. A bitcoin address is generated from a hash of the message and the smallest spendable amount of bitcoin (also transaction fee) is sent to that address. This will then be a publically verifyable timestamp. 
 
+    He also defines two protocols. First the "consensus protocol" is defined. This is the timestamping part, using Bitcoin. Then the "voting protocol" is defined. It deals with the actual voting, anonamization of ballots, detecting double votes and so on. It uses a modified version of BitMessage. 
+
 ## Links
 
  * [Wikipedia - List of proof-of-work functions](https://en.wikipedia.org/wiki/Proof-of-work_system#List_of_proof-of-work_functions)
