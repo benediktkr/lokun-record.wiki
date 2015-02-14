@@ -34,8 +34,8 @@ There are two blockchain implementations to consider. First the original Bitcoin
 
 ## Questions I need to answer
 
- * Why did Borgstrup also use the Bitcoin blockchain?
- * Is it possible to use the blockchain from a modified BitMessage protocol for timestamps? 
+ * ~~Why did Borgstrup also use the Bitcoin blockchain?~~ - BitMessage doesn't have a blockchain
+ * ~~Is it possible to use the blockchain from a modified BitMessage protocol for timestamps?~~
  * Is an economic incentive really needed for voting? 
  * Is an incentive needed at all or is a non-economic incentive needed/useful?
  * What would be the proof-of-work function? 
@@ -45,6 +45,12 @@ There are two blockchain implementations to consider. First the original Bitcoin
  * What sort of proof-of-work suits it?
  * Is there any point in having the Voting Authority submit proof-of-work for authenticated addresses/users/voters?
  * BitMessage doesn't use a blockchain?
+
+## Concepts I need to explore deeper 
+
+ * Linkable ring signatures
+
+    Used in Borgstrup's masters thesis. Explenation given is too mathematical and focuses on his adaptation of them for Elliptic Curves.  
 
 ## Protocols to consider
 
