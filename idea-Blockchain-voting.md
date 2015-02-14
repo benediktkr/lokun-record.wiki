@@ -1,8 +1,10 @@
-Using a Blockchain for voting *seems* like the perfect solution. It's distributed, every action/transaction has to be validated by the peers and it's open. I think it is possible to leverate the blockchain technology to create a trusted voting system. 
+Using a Blockchain for voting *seems* like the perfect solution. It's distributed, every action/transaction has to be validated by the peers and it's open. I think it is possible to leverate the blockchain technology to create a trusted voting system.
+
+There are also technologies such as BitMessage, that are distributed and trust-less in nature, do not use a blockchain to achieve this goal. We can think of a blockchain as a distributed timestamping mechanism, something that is probably needed for a distributed voting protocol.  
 
 # Current work
 
-I know about the following projects related to voting with blockchains. 
+I know about the following projects related to disributed voting (all seem to be using blockchains at some level of the protocol). 
 
  * www.democracyos.org
 
@@ -26,16 +28,17 @@ I know about the following projects related to voting with blockchains.
 
 # Ideas
 
-The approach by Borgstrup has a full implementation on github and should be considered the most complete (of the ones I know about). However, it has one shortcoming: it does not rely on it's own modified BitMessage blockchain. 
+The approach by Borgstrup has a full implementation on github and should be considered the most complete (of the ones I know about). However, it has one shortcoming: it relies on the actual Bitcoin blockchain through a web API. This both requires users to spend actual money to vote (specifically, timestamp the vote) and it requires trust in a aribrary website (although that part can be written off as an implementation detail).
 
 The idea is that before an election, a voting blockchain could be bootstrapped. The same blockchain might be used for multiple elections, or a new blockchain can be used. 
 
-There are two blockchain implementations to consider. First the original Bitcoin blockchain (as described in [the Bitcoin paper](http://bitcoin.org/bitcoin.pdf) or the BitMessage variation. With the BitMessage variation, messages are only kept for a certain amount of time before being discarded -- which suits an election perfectly. The votes can be archived, either by the voting authority or the community, by other means. Unclear weather this gives an advantage or not. 
+There are mainly two established protocols to consider. First the original Bitcoin blockchain (as described in [the Bitcoin paper](http://bitcoin.org/bitcoin.pdf) or the BitMessage variation. With the BitMessage variation, messages are only kept for a certain amount of time before being discarded -- which suits an election perfectly. The votes can be archived, either by the voting authority or the community, by other means. Unclear weather this gives an advantage or not. BitMessage also does not use a blockchain for timestamping. 
 
 ## Questions I need to answer
 
  * ~~Why did Borgstrup also use the Bitcoin blockchain?~~ - BitMessage doesn't have a blockchain
  * ~~Is it possible to use the blockchain from a modified BitMessage protocol for timestamps?~~
+ * Does BitMessage timestamp messages? (If yes - How? If no - Why not?)
  * Is an economic incentive really needed for voting? 
  * Is an incentive needed at all or is a non-economic incentive needed/useful?
  * What would be the proof-of-work function? 
@@ -45,6 +48,7 @@ There are two blockchain implementations to consider. First the original Bitcoin
  * What sort of proof-of-work suits it?
  * Is there any point in having the Voting Authority submit proof-of-work for authenticated addresses/users/voters?
  * BitMessage doesn't use a blockchain?
+ * In BitMessage, do other participants (that can not decrypt the message) validate the messages somehow?
 
 ## Concepts I need to explore deeper 
 
@@ -54,7 +58,7 @@ There are two blockchain implementations to consider. First the original Bitcoin
 
 ## Protocols to consider
 
-What is needed first is a blockchain implementation. The traditional way to create new altcoins is to fork the Litecoin project and build off there (multiple tutorials available). Borgstrup forked the PyBitMessage reference implementation. 
+The traditional way to create new altcoins is to fork the Litecoin project and build off there (multiple tutorials available). That would create a new blockchain. Borgstrup forked and modified the PyBitMessage reference implementation for the voting part. 
 
  1. Bitcoin/Litecoin blockchain
 
@@ -62,11 +66,11 @@ What is needed first is a blockchain implementation. The traditional way to crea
 
     ***Cons***: Designed aroud the idea of a currency.
 
- 2. BitMessage blockchain
+ 2. BitMessage
 
     ***Pros***: Not designed around the idea of a "currency". Messages are only kept for a certain amount of time. 
 
-    ***Cons***: Messages kept for a certain amount of time. 
+    ***Cons***: Messages kept for a certain amount of time. No blockchain. 
 
  3. Independent/own blockchain implementation
 
