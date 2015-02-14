@@ -56,6 +56,10 @@ There are mainly two established protocols to consider. First the original Bitco
 
     Used in Borgstrup's masters thesis. Explenation given is too mathematical and focuses on his adaptation of them for Elliptic Curves.  
 
+ * Commitcoin
+
+    Mention in Borgstrup's thesis (p.64)
+
 ## Protocols to consider
 
 The traditional way to create new altcoins is to fork the Litecoin project and build off there (multiple tutorials available). That would create a new blockchain. Borgstrup forked and modified the PyBitMessage reference implementation for the voting part. 
