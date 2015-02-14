@@ -109,7 +109,15 @@ In iceland, we have multiple schemes to authenticate icelanders. Íslandslykill 
 Other schemes apply to other voting domains as appropriate. 
 
 ## Using the blockchain
- 
+
+### Proof-of-work
+
+The Bitcoin blockchain requires proof-of-work from participants in the network (partially colliding hash) to proove spent CPU cycles of miners to form new blocks. Since the proof-of-work is a hash, it proves that the particiant has seen the transactions that it claims. If the participant finds a hash collision of the required length (the difficulty in the network), it forms a block and reaps the block reward. 
+
+Even if a participant does not compute a hash collision, the proof-of-work still proves that the included transactions were seen like that by the client. The power of the proof comes from many participants hashing the same transactions, thereby confirming what they saw. (Need to read up on this a little better)
+
+The BitMessage protocol requires a proof-of-work to SEND a message. The proof-of-work is adjusted with a difficulty (like in Bitcoin), with the aim of taking about 4 minutes to complete on an average computer. BitMessage also utilizes partial hash collisions (adjusted to the difficulty) as proof-of-work. The BitMessage paper is not clear on the purpose for the proof-of-work, but supposedly it is mean to make sending spam or other unsolicited messages hard/costly. 
+
  * What is a vote on the blockchain?
  * What is the proof-of-work?
  * What is the work?
