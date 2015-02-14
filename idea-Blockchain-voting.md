@@ -1,5 +1,8 @@
 Using a Blockchain for voting *seems* like the perfect solution. It's distributed, every action/transaction has to be validated by the peers and it's open. I think it is possible to leverate the blockchain technology to create a trusted voting system. 
 
+* auto-gen TOC:
+{:toc}
+
 # Current work
 
 I know about the following projects related to voting with blockchains. 
