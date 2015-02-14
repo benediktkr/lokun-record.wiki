@@ -16,7 +16,9 @@ I know about the following projects related to disributed voting (all seem to be
 
 * Jesper Borgstrup - Private, trustless and decentralized message consensus and voting schemes 
 
-    M.Sc. thesis by a danish university student. Uses a modified BitMessage protocol to post the votes to a "shared bulletin board", but uses Bitcoin (through www.blockr.io web api) to post timestamp messages on the bitcoin blockchain
+    M.Sc. thesis by a danish university student. Uses a modified BitMessage protocol to post the votes to a "shared bulletin board", but uses Bitcoin (through www.blockr.io web api) to post timestamp messages on the bitcoin blockchain. 
+
+    He splits participants into two groups. Posters (voters) and Timestampers. The timestamers will then spend bitcoins on the bitcoin blockchain to validate the votes. A bitcoin address is generated from a hash of the message and the smallest spendable amount of bitcoin (also transaction fee) is sent to that address. This will then be a publically verifyable timestamp. 
 
 ## Links
 
