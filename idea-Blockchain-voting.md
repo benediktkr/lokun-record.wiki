@@ -22,6 +22,7 @@ I know about the following projects related to voting with blockchains.
  * [BitMessage wiki - how does BitMessage work?](https://bitmessage.org/wiki/FAQ#How_does_Bitmessage_work)
  * [BitMessage paper](https://bitmessage.org/bitmessage.pdf) - very readable
  * [Bitcoin paper](http://bitcoin.org/bitcoin.pdf)
+ * [BitMessage wiki - proof-of-work](https://bitmessage.org/wiki/Proof_of_work)
 
 # Ideas
 
@@ -147,6 +148,9 @@ This is how the Bitcoin paper explains this:
 ### Proof-of-work in BitMessage
 
 The BitMessage protocol requires a proof-of-work to SEND a message. The proof-of-work is adjusted with a difficulty (like in Bitcoin), with the aim of taking about 4 minutes to complete on an average computer. BitMessage also utilizes partial hash collisions (adjusted to the difficulty) as proof-of-work. The BitMessage paper is not clear on the purpose for the proof-of-work, but supposedly it is mean to make sending spam or other unsolicited messages hard/costly. 
+
+[More information in the BitMessage wiki](https://bitmessage.org/wiki/Proof_of_work)
+
 
 ### Proof-of-work in a Voting Blockchain
 
