@@ -102,13 +102,23 @@ A voting protocol needs to have the following properties:
  3. A vote cannot be disupted, or disputes must be easily solved. 
  4. Only registed voters should be able to cast a vote. 
 
-Borgstrup's seems solid. Need to read more though. In short, he proposes to use Linkable ring-signatures (with the public keys of a number of valid voters) to 
+Borgstrup's seems solid. Need to read more though. In short, he proposes to use Linkable ring-signatures (with the public keys of a number of valid voters) to
 
  1. Prove that the vote comes from a registered voter. 
  2. The identity of the voter cannot be determined with higer probabiliy than random guessing
  3. Double votes are easily detectable
 
 As we can see, Borgstrup's approach covers all these points (Although point 3. is not explicitly listed). 
+
+Borgstrup explains linkable ring-signatures as 
+
+> Put shortly, it [Linkable ring-signatures] allows anyone to compose a list, or ring, of identities 
+> (i.e., public keys) and sign a message on behalf of the entire ring without
+> revealing which of the identities actually signed the message. In addition
+> to this, the signatures are linkable, which means that two signatures from
+> the same identity can be easily linked, so it is possible to detect if someone
+> in the ring has signed more than one message, but without disclosing the
+> identity of that signer.
 
 When the election finishes, all double votes wil be discared but the vote with the highest timestamp is kept. Thus, a voter can change his vote if they are coerced into voting against their own beliefs (or simply changed their mind). To allow a voter to retract their vote, we simply need to allow for the ballot to be empty. 
 
@@ -174,7 +184,6 @@ This is how the Bitcoin paper explains this:
 The BitMessage protocol requires a proof-of-work to SEND a message. The proof-of-work is adjusted with a difficulty (like in Bitcoin), with the aim of taking about 4 minutes to complete on an average computer. BitMessage also utilizes partial hash collisions (adjusted to the difficulty) as proof-of-work. The BitMessage paper is not clear on the purpose for the proof-of-work, but supposedly it is mean to make sending spam or other unsolicited messages hard/costly. 
 
 [More information in the BitMessage wiki](https://bitmessage.org/wiki/Proof_of_work)
-
 
 ### Proof-of-work in a Voting Blockchain
 
