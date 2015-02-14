@@ -138,7 +138,7 @@ When miners create new blocks, they get a monetary block reward (25 BTC currentl
 
 In a voting blockchain, votes would be mined into blocks, instead of transactions. So a miner would essentally be validating the votes on the fly. 
 
-But with a Voting-blockchain, economic incentives aren't possible in the same way. But a Voting System has a lot of differences compared to be a Currency system. For starters, Elections span a few days but a currency has to always be available. 
+But with a Voting-blockchain, economic incentives aren't possible in the same way. But a Voting System has a lot of differences compared to be a Currency system. For starters, Elections span a few days but a currency has to always be available. Thus, miners are effectively the guards or validators of the election. Maybe the term "validator" (or something more catchy) should be used in place of "miner". 
 
 Thus, miners in a voting blockchain will probably be motivated by something other than money. They might do it for idelogical reasons, e.g. because they believe in a public and open voting system. Parties in the election would probably also be motivated to run miners. Media organizations, free software organizations and educational institutions also come to mind as potential miners. 
 
