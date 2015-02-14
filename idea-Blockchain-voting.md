@@ -9,6 +9,7 @@ I know about the following projects related to voting with blockchains.
  * Your Priorities/Dyne.org - Also in infant stages. Dyne.org will probably implement a solution for Your Priorities that is based on FreeCoin. 
 
 * Jesper Borgstrup - Private, trustless and decentralized message consensus and voting schemes 
+
     M.Sc. thesis by a danish university student. Uses a modified BitMessage protocol to post the votes to a "shared bulletin board", but uses Bitcoin (through www.blockr.io web api) to post timestamp messages on the bitcoin blockchain
 
 ## Links
