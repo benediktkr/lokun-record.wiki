@@ -18,16 +18,16 @@ I know about the following projects related to voting with blockchains.
 
 ## Links
 
- * [A minimum viable blockchain implementation in Go](https://github.com/izqui/blockchain)
- * [The article on Minimum Viable Blockchains](https://www.igvita.com/2014/05/05/minimum-viable-block-chain/)
- * [Minimum viable blockchain - Reddit](https://www.reddit.com/r/Bitcoin/related/24sa7s/minimum_viable_block_chain/): Not much info. 
- * [Minimum viable blokchain - Hacker news](https://news.ycombinator.com/item?id=7699332): Very good info
  * [Wikipedia - List of proof-of-work functions](https://en.wikipedia.org/wiki/Proof-of-work_system#List_of_proof-of-work_functions)
  * [BitMessage wiki - how does BitMessage work?](https://bitmessage.org/wiki/FAQ#How_does_Bitmessage_work)
 
 # Ideas
 
 The approach by Borgstrup has a full implementation on github and should be considered the most complete (of the ones I know about). However, it has one shortcoming: it does not rely on it's own modified BitMessage blockchain. 
+
+The idea is that before an election, a voting blockchain could be bootstrapped. The same blockchain might be used for multiple elections, or a new blockchain can be used. 
+
+There are two blockchain implementations to consider. First the original Bitcoin blockchain (as described in [the Bitcoin paper](http://bitcoin.org/bitcoin.pdf) or the BitMessage variation. With the BitMessage variation, messages are only kept for a certain amount of time before being discarded -- which suits an election perfectly. The votes can be archived, either by the voting authority or the community, by other means. Unclear weather this gives an advantage or not. 
 
 ## Questions I need to answer
 
@@ -36,7 +36,38 @@ The approach by Borgstrup has a full implementation on github and should be cons
  * Is an economic incentive really needed for voting? 
  * Is an incentive needed at all or is a non-economic incentive needed/useful?
 
-## Minimum Viable Blockchains
+## Blockchains to consider
+
+What is needed first is a blockchain implementation. The traditional way to create new altcoins is to fork the Litecoin project and build off there (multiple tutorials available). Borgstrup forked the PyBitMessage reference implementation. 
+
+ 1. Bitcoin/Litecoin blockchain
+
+    ***Pros***: Most mature blockchain implementation.
+
+    ***Cons***: Designed aroud the idea of a currency.
+
+ 2. BitMessage blockchain
+
+    ***Pros***: Not designed around the idea of a "currency". Messages are only kept for a certain amount of time. 
+
+    ***Cons***: Messages kept for a certain amount of time. 
+
+ 3. Independent/own blockchain implementation
+
+    ***Pros***: Could be used in other projects (CertChain?), will not be designed around the idea of a currency. 
+
+    ***Cons***: Crypto is hard, high likelyhood of mistakes. Timeconsuming without concentrating on the core idea of a voting system. 
+
+### Minimum Viable Blockchain
+
+Blockchains are agnostic as to which sort of transactions they carry, although almost all implementations are designed for some sort of currency. 
+
+A "minimum viable blockchain" is excatly what the name says; a blockchain without a "currency layer". This seems to be a relatively new term and not much as been written about it. See the following links:
+
+ * [A minimum viable blockchain implementation in Go](https://github.com/izqui/blockchain)
+ * [The article on Minimum Viable Blockchains](https://www.igvita.com/2014/05/05/minimum-viable-block-chain/)
+ * [Minimum viable blockchain - Reddit](https://www.reddit.com/r/Bitcoin/related/24sa7s/minimum_viable_block_chain/): Not much info. 
+ * [Minimum viable blokchain - Hacker news](https://news.ycombinator.com/item?id=7699332): Very good info
 
 ## Voting protocol
 
