@@ -91,13 +91,20 @@ A "minimum viable blockchain" is excatly what the name says; a blockchain withou
 
 ## Voting protocol
 
-Borgstrup's seems solid. Need to read more though. 
+A voting protocol needs to have the following properties:
 
-Needs to have the following properties
+ 1. A vote cannot be linked with it's voter with a better probability than random guessing. (anonimity)
+ 2. A voter must be able to change his vote. (coercion-resistence)
+ 3. A vote cannot be disupted, or disputes must be easily solved. 
+ 4. Only registed voters should be able to cast a vote. 
 
- * A vote cannot be linked with it's voter with a better probability than random guessing. (anonimity)
- * A voter must be able to change his vote. (coercion-resistence)
- * A vote cannot be disupted, or disputes must be easily solved. 
+Borgstrup's seems solid. Need to read more though. In short, he proposes to use Linkable ring-signatures (with the public keys of a number of valid voters) to 
+
+ 1. Prove that the vote comes from a registered voter. 
+ 2. The identity of the voter cannot be determined with higer probabiliy than random guessing
+ 3. Double votes are easily detectable
+
+As we can see, Borgstrup's approach covers all these points (Although point 3. is not explicitly listed.)
 
 ## Mining and incentives
 
