@@ -44,8 +44,9 @@ There are two blockchain implementations to consider. First the original Bitcoin
  * What is a vote on the blochain (How is is represented) ?
  * What sort of proof-of-work suits it?
  * Is there any point in having the Voting Authority submit proof-of-work for authenticated addresses/users/voters?
+ * BitMessage doesn't use a blockchain?
 
-## Blockchains to consider
+## Protocols to consider
 
 What is needed first is a blockchain implementation. The traditional way to create new altcoins is to fork the Litecoin project and build off there (multiple tutorials available). Borgstrup forked the PyBitMessage reference implementation. 
 
