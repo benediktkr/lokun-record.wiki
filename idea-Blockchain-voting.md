@@ -4,9 +4,13 @@ Using a Blockchain for voting *seems* like the perfect solution. It's distribute
 
 I know about the following projects related to voting with blockchains. 
 
- * www.democracyos.org - Say on their front page that they use blockchains but I cannot find this in their code. I think it is in the infant stages and has not been implemented yet. 
+ * www.democracyos.org
 
- * Your Priorities/Dyne.org - Also in infant stages. Dyne.org will probably implement a solution for Your Priorities that is based on FreeCoin. 
+    State on their front page that they use blockchains but I cannot find this in their code. I think it is in the infant stages and has not been implemented yet. 
+
+ * Your Priorities/Dyne.org
+
+    Also in infant stages. Dyne.org will probably implement a solution for Your Priorities that is based on FreeCoin. 
 
 * Jesper Borgstrup - Private, trustless and decentralized message consensus and voting schemes 
 
