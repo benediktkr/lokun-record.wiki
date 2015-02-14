@@ -111,7 +111,23 @@ Other schemes apply to other voting domains as appropriate.
 
 ## Using the blockchain
 
+Some questoins:
+
+ * What is a vote on the blochain (How is is represented) ?
+ * What sort of proof-of-work suits it?
+ * Is there any point in having the Voting Authority submit proof-of-work for authenticated addresses/users/voters?
+
 ### Proof-of-work
+
+Wikipedia defines "proof-of-work" as (not the use of "economic"):
+
+> A proof-of-work (POW) system (or protocol, or function) is an economic measure to deter denial of service attacks and other service abuses such as spam on a network by requiring some work from the service requester, usually meaning processing time by a computer.
+
+It is currently unclear to me how nessecary a proof-of-work function is for a non-currency blockchain. Perhaps we can do without one? 
+
+We need to look at how a Voting Blockchain can be abused and what the attack vectors are and if a proof-of-work function can be used to make said abuse harder or more costly (in terms of e.g. CPU cycles). I think this is heavily linked to how voters are issued voting addresses. 
+
+#### Proof-of-work in Bitcoin
 
 The Bitcoin blockchain requires proof-of-work from participants in the network (partially colliding hash) to proove spent CPU cycles of miners to form new blocks. Since the proof-of-work is a hash, it proves that the particiant has seen the transactions that it claims. If the participant finds a hash collision of the required length (the difficulty in the network), it forms a block and reaps the block reward. 
 
@@ -131,8 +147,11 @@ This is how the Bitcoin paper explains this:
 >
 > 6)Nodes express their acceptance of the block by working on creating the next block in the chain, using the hash of the accepted block as the previous hash
 
+#### Proof-of-work in BitMessage
+
 The BitMessage protocol requires a proof-of-work to SEND a message. The proof-of-work is adjusted with a difficulty (like in Bitcoin), with the aim of taking about 4 minutes to complete on an average computer. BitMessage also utilizes partial hash collisions (adjusted to the difficulty) as proof-of-work. The BitMessage paper is not clear on the purpose for the proof-of-work, but supposedly it is mean to make sending spam or other unsolicited messages hard/costly. 
 
- * What is a vote on the blockchain?
+#### Proof-of-work in a Voting Blockchain
+
  * What is the proof-of-work?
  * What is the work?
