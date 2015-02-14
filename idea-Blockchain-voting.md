@@ -104,7 +104,9 @@ Borgstrup's seems solid. Need to read more though. In short, he proposes to use 
  2. The identity of the voter cannot be determined with higer probabiliy than random guessing
  3. Double votes are easily detectable
 
-As we can see, Borgstrup's approach covers all these points (Although point 3. is not explicitly listed.)
+As we can see, Borgstrup's approach covers all these points (Although point 3. is not explicitly listed). 
+
+When the election finishes, all double votes wil be discared but the vote with the highest timestamp is kept. Thus, a voter can change his vote if they are coerced into voting against their own beliefs (or simply changed their mind). To allow a voter to retract their vote, we simply need to allow for the ballot to be empty. 
 
 ## Mining and incentives
 
