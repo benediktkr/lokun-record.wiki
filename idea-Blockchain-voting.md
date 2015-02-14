@@ -1,9 +1,5 @@
 Using a Blockchain for voting *seems* like the perfect solution. It's distributed, every action/transaction has to be validated by the peers and it's open. I think it is possible to leverate the blockchain technology to create a trusted voting system. 
 
-* auto-gen TOC:
-
-{:toc}
-
 # Current work
 
 I know about the following projects related to voting with blockchains. 
@@ -44,6 +40,9 @@ There are two blockchain implementations to consider. First the original Bitcoin
  * What would be the proof-of-work function? 
  * Are there any benefits to making it hard for the Voting Authority to authorize users/addresses?
  * How can a Voting Authority authorize a user and guaranteeing that it does not link the user to their ballot/address or other identifying parts of information? 
+ * What is a vote on the blochain (How is is represented) ?
+ * What sort of proof-of-work suits it?
+ * Is there any point in having the Voting Authority submit proof-of-work for authenticated addresses/users/voters?
 
 ## Blockchains to consider
 
@@ -88,15 +87,7 @@ Needs to have the following properties
  * A voter must be able to change his vote. (coercion-resistence)
  * A vote cannot be disupted, or disputes must be easily solved. 
 
-## Using the blockchain
-
-Some questoins:
-
- * What is a vote on the blochain (How is is represented) ?
- * What sort of proof-of-work suits it?
- * Is there any point in having the Voting Authority submit proof-of-work for authenticated addresses/users/voters?
-
-### Mining and incentives
+## Mining and incentives
 
 The blockchain was designed for Bitcoin, a currency. There are three kinds of participants in the network
 
@@ -106,11 +97,13 @@ The blockchain was designed for Bitcoin, a currency. There are three kinds of pa
 
 When miners create new blocks, they get a monetary block reward (25 BTC currently). This economic incentive is seen as both useful and needed for Bitcoin, otherwise there would be no miners to generate new blocks. 
 
+In a voting blockchain, votes would be mined into blocks, instead of transactions. So a miner would essentally be validating the votes on the fly. 
+
 But with a Voting-blockchain, economic incentives aren't possible in the same way. But a Voting System has a lot of differences compared to be a Currency system. For starters, Elections span a few days but a currency has to always be available. 
 
 Thus, miners in a voting blockchain will probably be motivated by something other than money. They might do it for idelogical reasons, e.g. because they believe in a public and open voting system. Parties in the election would probably also be motivated to run miners. Media organizations, free software organizations and educational institutions also come to mind as potential miners. 
 
-### Authenticate users / voting addresses
+## Authenticate users / voting addresses
 
 In a general parliametary election in Iceland, only Icelandic citizen should be able to vote. Then authentication can possibly happen on two levels;
 
@@ -119,9 +112,9 @@ In a general parliametary election in Iceland, only Icelandic citizen should be 
 
 In iceland, we have multiple schemes to authenticate icelanders. Íslandslykill and digital certificates issued by Auðkenni. There also is Íslandsrót, but it hasn't signed anything beyond the itermediary certs of Auðkenni. 
 
-Other schemes apply to other voting domains as appropriate. 
+Other schemes apply to other voting domains as appropriate. This would be an implementation "detail" specific to each country, municipality or election. 
 
-### Proof-of-work
+## Proof-of-work
 
 Wikipedia defines "proof-of-work" as (not the use of "economic"):
 
@@ -131,7 +124,7 @@ It is currently unclear to me how nessecary a proof-of-work function is for a no
 
 We need to look at how a Voting Blockchain can be abused and what the attack vectors are and if a proof-of-work function can be used to make said abuse harder or more costly (in terms of e.g. CPU cycles). I think this is heavily linked to how voters are issued voting addresses. 
 
-#### Proof-of-work in Bitcoin
+### Proof-of-work in Bitcoin
 
 The Bitcoin blockchain requires proof-of-work from participants in the network (partially colliding hash) to proove spent CPU cycles of miners to form new blocks. Since the proof-of-work is a hash, it proves that the particiant has seen the transactions that it claims. If the participant finds a hash collision of the required length (the difficulty in the network), it forms a block and reaps the block reward. 
 
@@ -151,11 +144,11 @@ This is how the Bitcoin paper explains this:
 >
 > 6)Nodes express their acceptance of the block by working on creating the next block in the chain, using the hash of the accepted block as the previous hash
 
-#### Proof-of-work in BitMessage
+### Proof-of-work in BitMessage
 
 The BitMessage protocol requires a proof-of-work to SEND a message. The proof-of-work is adjusted with a difficulty (like in Bitcoin), with the aim of taking about 4 minutes to complete on an average computer. BitMessage also utilizes partial hash collisions (adjusted to the difficulty) as proof-of-work. The BitMessage paper is not clear on the purpose for the proof-of-work, but supposedly it is mean to make sending spam or other unsolicited messages hard/costly. 
 
-#### Proof-of-work in a Voting Blockchain
+### Proof-of-work in a Voting Blockchain
 
  * What is the proof-of-work?
  * What is the work?
