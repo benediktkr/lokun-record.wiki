@@ -112,6 +112,8 @@ Borgstrup's seems solid. Need to read more though. In short, he proposes to use 
 
 As we can see, Borgstrup's approach covers all these points (Although point 3. is not explicitly listed). 
 
+### Linkable ring-signatures
+
 Borgstrup explains linkable ring-signatures as 
 
 > Put shortly, it [Linkable ring-signatures] allows anyone to compose a list, or ring, of identities 
