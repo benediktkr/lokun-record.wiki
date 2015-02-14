@@ -20,6 +20,7 @@ I know about the following projects related to voting with blockchains.
 
  * [Wikipedia - List of proof-of-work functions](https://en.wikipedia.org/wiki/Proof-of-work_system#List_of_proof-of-work_functions)
  * [BitMessage wiki - how does BitMessage work?](https://bitmessage.org/wiki/FAQ#How_does_Bitmessage_work)
+ * [BitMessage paper](https://bitmessage.org/bitmessage.pdf) - very readable
 
 # Ideas
 
