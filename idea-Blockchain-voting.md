@@ -58,7 +58,7 @@ There are mainly two established protocols to consider. First the original Bitco
 
  * Commitcoin
 
-    Mention in Borgstrup's thesis (p.64)
+    Mention in Borgstrup's thesis (p.64 and reference 14)
 
 ## Protocols to consider
 
