@@ -84,7 +84,15 @@ Needs to have the following properties
  * A voter must be able to change his vote. (coercion-resistence)
  * A vote cannot be disupted, or disputes must be easily solved. 
 
-## Mining and incentives
+## Using the blockchain
+
+Some questoins:
+
+ * What is a vote on the blochain (How is is represented) ?
+ * What sort of proof-of-work suits it?
+ * Is there any point in having the Voting Authority submit proof-of-work for authenticated addresses/users/voters?
+
+### Mining and incentives
 
 The blockchain was designed for Bitcoin, a currency. There are three kinds of participants in the network
 
@@ -98,7 +106,7 @@ But with a Voting-blockchain, economic incentives aren't possible in the same wa
 
 Thus, miners in a voting blockchain will probably be motivated by something other than money. They might do it for idelogical reasons, e.g. because they believe in a public and open voting system. Parties in the election would probably also be motivated to run miners. Media organizations, free software organizations and educational institutions also come to mind as potential miners. 
 
-## Authenticate users / voting addresses
+### Authenticate users / voting addresses
 
 In a general parliametary election in Iceland, only Icelandic citizen should be able to vote. Then authentication can possibly happen on two levels;
 
@@ -108,14 +116,6 @@ In a general parliametary election in Iceland, only Icelandic citizen should be 
 In iceland, we have multiple schemes to authenticate icelanders. Íslandslykill and digital certificates issued by Auðkenni. There also is Íslandsrót, but it hasn't signed anything beyond the itermediary certs of Auðkenni. 
 
 Other schemes apply to other voting domains as appropriate. 
-
-## Using the blockchain
-
-Some questoins:
-
- * What is a vote on the blochain (How is is represented) ?
- * What sort of proof-of-work suits it?
- * Is there any point in having the Voting Authority submit proof-of-work for authenticated addresses/users/voters?
 
 ### Proof-of-work
 
