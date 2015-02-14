@@ -155,7 +155,7 @@ Other schemes apply to other voting domains as appropriate. This would be an imp
 
 ## Proof-of-work
 
-Wikipedia defines "proof-of-work" as (not the use of "economic"):
+Wikipedia defines "proof-of-work" as (note the use of "economic"):
 
 > A proof-of-work (POW) system (or protocol, or function) is an economic measure to deter denial of service attacks and other service abuses such as spam on a network by requiring some work from the service requester, usually meaning processing time by a computer.
 
