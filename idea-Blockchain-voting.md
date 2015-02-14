@@ -189,3 +189,12 @@ The BitMessage protocol requires a proof-of-work to SEND a message. The proof-of
 
  * What is the proof-of-work?
  * What is the work?
+
+One possible way to structure such a blockchain protocol would be 
+
+ 1. A new blockchain is bootstrapped for an election
+ 2. A bunch of "coins" are pre-mined for the election
+ 3. Users can recieve coins after authenticating themselves as valid voters (should be done as seamlessly as possible)
+ 4. To vote, the user spends a coin and attaches the a signed ballot (with a linkable ring-signature) to the transaction. Thus, posting their vote to the public blockchain without revealing who they are. (NOTE: Their IP address is connected to the transaction in the blockchain. What are the implications of this?)
+ 5. The voluntary miners (see section above) are running during the election and in regular intervals, mine new voting blocks, thus validating the votes. 
+ 6. Finish this list
