@@ -35,6 +35,9 @@ There are two blockchain implementations to consider. First the original Bitcoin
  * Is it possible to use the blockchain from a modified BitMessage protocol for timestamps? 
  * Is an economic incentive really needed for voting? 
  * Is an incentive needed at all or is a non-economic incentive needed/useful?
+ * What would be the proof-of-work function? 
+ * Are there any benefits to making it hard for the Voting Authority to authorize users/addresses?
+ * How can a Voting Authority authorize a user and guaranteeing that it does not link the user to their ballot/address or other identifying parts of information? 
 
 ## Blockchains to consider
 
