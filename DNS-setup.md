@@ -47,3 +47,15 @@ The key points (and differences to the former system) are as follows
     */5 * * * * /usr/bin/python /srv/dns/updatebind.py --update-zone -r > /dev/null
     20 4 * * * /usr/bin/python /srv/dns/updatebind.py --update-named-conf-options > /dev/null
     ```
+
+ 6. Update the following files to reflect the IP or FQDN of the current system
+
+     * `/etc/resolv.conf`
+     * `/etc/bind/db.override`
+     * `/etc/mailname`
+
+ 7. Restart bind
+
+    ```
+    # /etc/init.d/bind9 restart
+    ``` 
