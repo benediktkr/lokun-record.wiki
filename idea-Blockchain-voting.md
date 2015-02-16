@@ -155,6 +155,10 @@ In iceland, we have multiple schemes to authenticate icelanders. Íslandslykill 
 
 Other schemes apply to other voting domains as appropriate. This would be an implementation "detail" specific to each country, municipality or election. 
 
+## Mobile and vote-and-run users
+
+Not every participant in the network has to be a miner. Not everyone even has to relay transactions. Clients can e.g. be so-called SPV nodes (see the [bitcoin paper](http://bitcoin.org/bitcoin.pdf) section on SPV clients), meaning that they do not keep their own copy of the blockchain. Instead, they connect to other nodes and trusts them. This works well in Bitcoin (a good example is the "Bitcoin Wallet" program for Android)
+
 ## Proof-of-work
 
 Wikipedia defines "proof-of-work" as (note the use of "economic"):
