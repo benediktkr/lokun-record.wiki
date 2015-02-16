@@ -16,24 +16,30 @@ The key points (and differences to the former system) are as follows
     # pip install requests
     ```
 
- 2. Get the `updatebind.py` script from `lokun` (private) repo and store in `/srv/dns`, also include `config.py` and fill out accordingly
+ 2. Create `log/` and `dns/` in `/srv/. Get the `updatebind.py` script from `lokun` (private) repo and store in `/srv/dns`, also include `config.py` and fill out accordingly. 
+
+    ```
+    # mkdir /srv/dns /srv/log
+    # cp lokun/dns/updatebind.py lokun/dns/config.py /srv/dns 
+    ``` 
 
  3. Create the zone file and `named.conf.options`
 
     ```
-    # python /srv/dns/updatebind --update-zone --update-named-conf-options
+    # python /srv/dns/updatebind.py --update-zone --update-named-conf-options
     # /etc/init.d/bind9 restart
     ```
 
- 4. Copy the override zone file `/etc/bind/db.overide` from `lokun` repo.
+ 4. Copy the files to override zones from the private repo; `db.override` for the override zone itself and `named.conf.local` for mapping domains to the override zone. Place them in `/etc/bind`
+
+    ```
+    # cp lokun/dns/db.override lokun/dns/named.conf.local /etc/bind
+    # /etc/init.d/bind restart
+    ```
 
     There are on secrets to this, see [Tunlr-Clone](https://corporate-gadfly.github.io/Tunlr-Clone/) if you want your own. 
 
- 5. Copy `/etc/bind/named.conf.local` from the same repo. Maps domains to override zone. 
-
- 6. Restart bind
-
- 7. Put the following lines in cronjob: 
+ 5. Put the following lines in cronjob: 
 
     ```
     */5 * * * * /usr/bin/python /srv/dns/updatebind.py --update-zone -r > /dev/null
