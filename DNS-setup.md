@@ -10,17 +10,19 @@ The DNS structure is as follows
 1. Install `build-essential` with apt
 
 ```
-    # apt-get install build-essential 
+# apt-get install build-essential 
 ```
 
 2. Install djbdns
 
+```
     # wget http://cr.yp.to/djbdns/djbdns-1.05.tar.gz
     # tar xzvf djbdns-1.05.tar.gz
     # cd djbdns-1.05
     # echo gcc -O2 -include /usr/include/errno.h > conf-cc
     # make
     # make setup check
+``` 
 
 3. Create users for `dnscache`
 
