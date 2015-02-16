@@ -16,7 +16,7 @@ The key points (and differences to the former system) are as follows
     # pip install requests
     ```
 
- 2. Create `log/` and `dns/` in `/srv/. Get the `updatebind.py` script from `lokun` (private) repo and store in `/srv/dns`, also include `config.py` and fill out accordingly. 
+ 2. Create `log/` and `dns/` in `/srv/`. Get the `updatebind.py` script from `lokun` (private) repo and store in `/srv/dns`, also include `config.py` and fill out accordingly. 
 
     ```
     # mkdir /srv/dns /srv/log
@@ -36,6 +36,8 @@ The key points (and differences to the former system) are as follows
     # cp lokun/dns/db.override lokun/dns/named.conf.local /etc/bind
     # /etc/init.d/bind restart
     ```
+
+    ***IMPORTANT***: Remember to adjust the IP address in for the `NS` record (should be the IP of the DNS server) and for the `A` record (proxy server)
 
     There are on secrets to this, see [Tunlr-Clone](https://corporate-gadfly.github.io/Tunlr-Clone/) if you want your own. 
 
