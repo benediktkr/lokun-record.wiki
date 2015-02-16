@@ -29,6 +29,7 @@ I know about the following projects related to disributed voting (all seem to be
  * [BitMessage paper](https://bitmessage.org/bitmessage.pdf) - very readable
  * [Bitcoin paper](http://bitcoin.org/bitcoin.pdf)
  * [BitMessage wiki - proof-of-work](https://bitmessage.org/wiki/Proof_of_work)
+ * [Wikipedia - CryptoNote](https://en.wikipedia.org/wiki/CryptoNote)
 
 # Ideas
 
@@ -63,6 +64,10 @@ There are mainly two established protocols to consider. First the original Bitco
  * Commitcoin
 
     Mention in Borgstrup's thesis (p.64 and reference 14)
+
+ * CryptoNote
+
+    Uses linkable sing-signatures in a blockchain. 
 
 ## Protocols to consider
 
@@ -131,6 +136,8 @@ When the election finishes, all double votes wil be discared but the vote with t
 If using a bitcoin-like blockchain, there are (at least) two approaches to using linkable ring-signatures. 
 
  1. Make the addresses (derived from the public key) of the voter be a part of a linkable signature ring. Each option in the election has an vote-collecting address. The vote is cast by transferring a coin from the voters address to the address for their vote. 
+
+    This is what [CryptoNote](https://en.wikipedia.org/wiki/CryptoNote) appears to be doing. 
 
  2. Put the vote in the "message" part of the transaction, signed with the voters public key which belongs to a linkable signature ring. A single vote-collection address is sufficient in this scheme (multiple addresses may make sense for certain uses, but this scheme only requires one vote-collecting address). 
 
