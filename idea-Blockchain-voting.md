@@ -128,6 +128,12 @@ Borgstrup explains linkable ring-signatures as
 
 When the election finishes, all double votes wil be discared but the vote with the highest timestamp is kept. Thus, a voter can change his vote if they are coerced into voting against their own beliefs (or simply changed their mind). To allow a voter to retract their vote, we simply need to allow for the ballot to be empty. 
 
+If using a bitcoin-like blockchain, there are (at least) two approaches to using linkable ring-signatures. 
+
+ 1. Make the addresses (derived from the public key) of the voter be a part of a linkable signature ring. Each option in the election has an vote-collecting address. The vote is cast by transferring a coin from the voters address to the address for their vote. 
+
+ 2. Put the vote in the "message" part of the transaction, signed with the voters public key which belongs to a linkable signature ring. A single vote-collection address is sufficient in this scheme (multiple addresses may make sense for certain uses, but this scheme only requires one vote-collecting address). 
+
 ## Mining and incentives
 
 The blockchain was designed for Bitcoin, a currency. There are three kinds of participants in the network
