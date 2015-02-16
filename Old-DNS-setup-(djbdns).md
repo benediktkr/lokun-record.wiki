@@ -1,9 +1,11 @@
-The DNS structure is as follows
+The old DNS structure was as follows
 
  * ~~Every VPN node has a BIND instance that forwards dns queries to our DNS
  external DNS caches, that are running dnscache and djbdns.~~
  * VPN nodes dish out dns-cache0.lokun.is and dns-cache1.lokun.is as DNS caches
    for the clients via DHCP. 
+
+This is being phased out now at the time of writing (Feb 2015)
 
 # Installation of a DNS cache server 
 
