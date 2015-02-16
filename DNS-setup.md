@@ -53,6 +53,7 @@ The key points (and differences to the former system) are as follows
      * `/etc/resolv.conf`
      * `/etc/bind/db.override`
      * `/etc/mailname`
+     * `/etc/hosts`
 
  7. Restart bind
 
