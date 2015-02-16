@@ -9,7 +9,9 @@ The DNS structure is as follows
 
 1. Install `build-essential` with apt
 
+```
     # apt-get install build-essential 
+```
 
 2. Install djbdns
 
