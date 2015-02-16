@@ -4,6 +4,7 @@ The old DNS structure was as follows
  external DNS caches, that are running dnscache and djbdns.~~
  * VPN nodes dish out dns-cache0.lokun.is and dns-cache1.lokun.is as DNS caches
    for the clients via DHCP. 
+ * `huginn.utrad.is` and `muninn.utrad.is` were used as dns resolvers for `lokun.is` . 
 
 This is being phased out now at the time of writing (Feb 2015)
 
