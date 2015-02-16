@@ -1,4 +1,4 @@
-The [old djbdns setup ](https://github.com/benediktkr/lokun-record/wiki/Old-DNS-setup-(djbdns)) is bein replaced with a BIND based system. 
+The [old djbdns setup ](https://github.com/benediktkr/lokun-record/wiki/Old-DNS-setup-(djbdns)) is being replaced with a BIND based system. 
 
 The key points (and differences to the former system) are as follows 
 
