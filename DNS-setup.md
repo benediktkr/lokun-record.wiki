@@ -1,12 +1,11 @@
 The DNS structure is as follows
 
  * ~~Every VPN node has a BIND instance that forwards dns queries to our DNS
- external DNS caches, that are running dnscache and djbdns. ~~
+ external DNS caches, that are running dnscache and djbdns.~~
  * VPN nodes dish out dns-cache0.lokun.is and dns-cache1.lokun.is as DNS caches
    for the clients via DHCP. 
 
-Installation of a DNS cache server 
-====
+# Installation of a DNS cache server 
 
 1. Install `build-essential` with apt
 
