@@ -8,11 +8,12 @@ The key points (and differences to the former system) are as follows
  4. Zones such as `netflix.com` are being overridden and directed through a US based proxy
 
 # Setup
+
  1. Install from apt and pip
 
     ```
-    sudo apt-get install bind9 python-pip python-dev
-    pip install requests
+    # sudo apt-get install bind9 python-pip python-dev
+    # pip install requests
     ```
 
  2. Get the `updatebind.py` script from `lokun` (private) repo and store in `/srv/dns`, also include `config.py` and fill out accordingly
@@ -20,8 +21,8 @@ The key points (and differences to the former system) are as follows
  3. Create the zone file and `named.conf.options`
 
     ```
-    python /srv/dns/updatebind --update-zone --update-named-conf-options
-    /etc/init.d/bind9 restart
+    # python /srv/dns/updatebind --update-zone --update-named-conf-options
+    # /etc/init.d/bind9 restart
     ```
 
  4. Copy the override zone file `/etc/bind/db.overide` from `lokun` repo.
