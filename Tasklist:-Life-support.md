@@ -21,3 +21,4 @@ C          | ?
 2  | A            | Answer TorrentFreak        | Pending               | Feb 21. 
 3  | B            | Recurring payments (DalPay)|                       |
 4  | A            | PFS compliance             | [#34](https://github.com/benediktkr/lokun-record/pull/34) | March 1st. 
+5  | C            | ZeroMQ fun!                | [#38](https://github.com/benediktkr/lokun-record/pull/38) |
