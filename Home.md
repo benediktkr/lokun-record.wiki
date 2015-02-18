@@ -5,6 +5,7 @@
 1. [Use of rrdtool to generate graphs](https://github.com/benediktkr/lokun-record/wiki/rrdtool-Documentation)
 2. [Old dns setp: Using djbdns for dns caches](https://github.com/benediktkr/lokun-record/wiki/Old-DNS-setup-%28djbdns%29)
 3. [Current DNS setup](https://github.com/benediktkr/lokun-record/wiki/DNS-setup)
+4. [Tasklist: Life support](https://github.com/benediktkr/lokun-record/wiki/Tasklist:-Life-support)
 
 # Unrelated ideas
 
