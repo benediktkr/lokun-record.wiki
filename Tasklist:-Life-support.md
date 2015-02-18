@@ -26,4 +26,5 @@ C          | ?
 7  | A            | Automatically rotate GQ servers | Would like to have 6 first. 
 8  | A            | Eir monitor all VPN nodes  | Write simple script to test all VPN nodes. 
 9  | A            | Migrate from djbdns to BIND | Migrate the IP on digital ocean
-10 | B            | Move `api` and `www` from Linode to DO |  $10 isntead of $40 monthly
+10 | B            | Move `api` and `www` from Linode to DigitalOcean |  $10 isntead of $40 monthly
+11 | A            | Use kronas instead of percentage for VSK | [Issue #33](https://github.com/benediktkr/lokun-record/issues/33)
