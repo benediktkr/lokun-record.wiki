@@ -25,7 +25,7 @@ C          | ?
 6  | B            | Sign responses from record | 
 7  | A            | Automatically rotate GQ servers | Would like to have 6 first. 
 8  | A            | Eir monitor all VPN nodes  | Write simple script to test all VPN nodes. 
-~~9~~  | ~~A~~    | ~~Migrate from djbdns to BIND ~~ | Waiting for ISNIC 
+~~9~~  | ~~A    | Migrate from djbdns to BIND~~ | Waiting for ISNIC 
 10 | B            | Move `api` and `www` from Linode to DigitalOcean |  $10 isntead of $40 monthly
 11 | A            | Longterm small issues | [Issue #39](https://github.com/benediktkr/lokun-record/issues/39)
 12 | C            | billing | [Issue #19](https://github.com/benediktkr/lokun-record/issues/19)
