@@ -26,8 +26,6 @@ C          | ?
 6  | B            | Sign responses from record | 
 7  | A            | Automatically rotate GQ servers | Would like to have 6 first. 
 8  | A            | Eir monitor all VPN nodes  | Write simple script to test all VPN nodes. 
-
-
 11 | A            | Longterm small issues | [Issue #39](https://github.com/benediktkr/lokun-record/issues/39)
 12 | C            | billing | [Issue #19](https://github.com/benediktkr/lokun-record/issues/19)
 13 | A            | finish hardening openvpn and openssh | 
