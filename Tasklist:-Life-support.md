@@ -25,7 +25,7 @@ C          | ?
 6  | B            | Sign responses from record | 
 7  | A            | Automatically rotate GQ servers | Would like to have 6 first. 
 8  | A            | Eir monitor all VPN nodes  | Write simple script to test all VPN nodes. 
-9  | A            | Migrate from djbdns to BIND | Image ready. Need to download ~~ `dns-cache0` ~~ `dns-cache1` and create new from template. Should get same IP. 
+9  | A            | Migrate from djbdns to BIND | Image ready. Need to download ~~dns-cache0~~ `dns-cache1` and create new from template. Should get same IP. 
 10 | B            | Move `api` and `www` from Linode to DigitalOcean |  $10 isntead of $40 monthly
 11 | A            | Use kronas instead of percentage for VSK | [Issue #33](https://github.com/benediktkr/lokun-record/issues/33)
 12 | C            | billing | [Issue #19](https://github.com/benediktkr/lokun-record/issues/19)
