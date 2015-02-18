@@ -14,7 +14,7 @@ C          | ?
 
 # Tasks
 
-   | **Category** | **Task name**              |  **Info***
+   | **Category** | **Task name**              |  **Info**
 ---|:-------------|:---------------------------|:--------------
 0  | A            | Create GreenQloud accounts | Started              
 1  | B            | Lokun.is english           | Have online before TF publication 
