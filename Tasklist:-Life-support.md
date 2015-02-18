@@ -10,8 +10,6 @@ C          | ?
 
 # Tasks
 
-**Category** | **Task**     | **Issue** | 
--------------|:------------
-:8ball:      | Request for approval
-:+1:         | Pull request is approved, please merge to master
-:-1:         | wtf
+   | **Category** | **Task name**              | **Issue or pull request** |  Status
+---|:-------------|:---------------------------|:--------------------------|--------
+1  | A            | Create GreenQloud accounts |                           | Started         
