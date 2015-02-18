@@ -29,3 +29,4 @@ C          | ?
 10 | B            | Move `api` and `www` from Linode to DigitalOcean |  $10 isntead of $40 monthly
 11 | A            | Longterm small issues | [Issue #39](https://github.com/benediktkr/lokun-record/issues/39)
 12 | C            | billing | [Issue #19](https://github.com/benediktkr/lokun-record/issues/19)
+13 | A            | finish hardening openvpn and openssh | 
