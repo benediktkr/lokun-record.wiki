@@ -28,3 +28,4 @@ C          | ?
 9  | A            | Migrate from djbdns to BIND | Migrate the IP on digital ocean
 10 | B            | Move `api` and `www` from Linode to DigitalOcean |  $10 isntead of $40 monthly
 11 | A            | Use kronas instead of percentage for VSK | [Issue #33](https://github.com/benediktkr/lokun-record/issues/33)
+12 | C            | billing | [Issue #19](https://github.com/benediktkr/lokun-record/issues/19)
