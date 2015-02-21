@@ -19,7 +19,6 @@ C          | ?
 ---|:-------------|:---------------------------|:--------------
 0  | A            | Create GreenQloud accounts | Started              
 1  | B            | Lokun.is english           | Have online before TF publication 
-2  | A            | Answer TorrentFreak        | Answer before Feb 21.     
 3  | B            | Recurring payments (DalPay)|                   
 4  | A            | PFS compliance             | [PR #34](https://github.com/benediktkr/lokun-record/pull/34). Check letter date. 
 5  | C            | ZeroMQ fun!                | [PR #38](https://github.com/benediktkr/lokun-record/pull/38) 
@@ -37,6 +36,7 @@ Actively working on, max 3
    | **Category** | **Task name**              |  **Info**
 ---|:-------------|:---------------------------|:--------------
 10 | A            | ~~Move Linode->DigitalOcean: www,~~ `api` |  New webserver is active
+2  | A            | Answer TorrentFreak        | Answer before Feb 21. Answers written
 
 
 ## Done
