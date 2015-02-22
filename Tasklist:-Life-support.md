@@ -36,10 +36,10 @@ Actively working on, max 3
    | **Category** | **Task name**              |  **Info**
 ---|:-------------|:---------------------------|:--------------
 10 | A            | ~~Move Linode->DigitalOcean: www,~~ `api` |  New webserver is active
-2  | A            | Answer TorrentFreak        | Answer before Feb 21. Answers written
 
 
 ## Done
        | **Category** | **Task name**                   |  **Info**
 -------|:-------------|:--------------------------------|:--------------
 ~~9~~  | ~~A~~        | ~~Migrate from djbdns to BIND~~ | 
+~~2~~  | ~~A~~        | ~~Answer TorrentFreak~~         | 
